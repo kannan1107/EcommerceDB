@@ -1,10 +1,9 @@
-# Project Title
+# E-Cmmerce Database
 
 E-Cmmerce Database
 
-## Description
+## E-Cmmerce Database sample on Mysql quarys
 
-E-Cmmerce Database sample on Mysql quarys
 
 ## Getting Started
 
@@ -13,7 +12,7 @@ E-Cmmerce Database sample on Mysql quarys
 * E-Cmmerce Database create
 * tables create and insert data
 
-### List of Data
+### List of Data Tables
 
 * Customers
 * Products
