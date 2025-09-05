@@ -47,8 +47,8 @@ command to run if program contains helper info
 
 Contributors names and contact info
 
-ex. Kannan
-ex. [@kannan](kannan11071985@gmail.com)
+ Kannan
+ [@kannan](kannan11071985@gmail.com)
 
 ## Version History
 
